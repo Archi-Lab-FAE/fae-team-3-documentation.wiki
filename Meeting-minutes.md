@@ -1,0 +1,1 @@
+Dieser Abschnitt enthält Notizen, welche bei Teammeetings entstanden sind..
