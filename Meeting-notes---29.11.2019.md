@@ -7,4 +7,6 @@
   * Dort die Möglichkeit, JA oder NEIN zu drücken
   * Verschicken des nötigen Post-Requests
 * Option SonarLint zu verwenden um vorherige Bad-Smells zu verhindern und die Code-Qualität zu erhöhen.
-
+* Dokumentation der API steht zur Diskussion
+  * Möglich Swagger zu nutzen
+* Domain Vision Statement nur in der Readme
