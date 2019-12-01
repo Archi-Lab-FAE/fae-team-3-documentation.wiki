@@ -1,5 +1,5 @@
 ## Teammitglieder
-* Alessandro Gaetano Tuttobene
+* Alessandro Tuttobene
 * Johannes Quack
 * Maurice Bartoszewicz
 * Sebastian Quast
