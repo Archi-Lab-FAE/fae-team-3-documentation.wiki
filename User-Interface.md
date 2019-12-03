@@ -3,8 +3,8 @@
 Damit das System praxisnah simuliert werden kann, wird als Nachricht eine E-Mail an Kontaktpersonen versandt. 
 Diese E-Mails werden zu Testzwecken von `fae.nachrichtensystem@gmail.com` versandt.
 
-Die Weboberfläche ist recht simpel gehalten und zunächst einmal [hier](https://github.com/aletutto/fae-antwort-webinterface)
-zu finden.
+Die Weboberfläche ist recht simpel gehalten und das Repository ist [hier](https://github.com/aletutto/fae-antwort-webinterface)  
+zu finden. Eine Live-Version befindet sich unter [fae.aletutto.de](https://fae.aletutto.de).
 
 ## Ablauf
 Eine Mail wird in dem Moment verschickt, in dem eine Ausnahmesituation erstellt wird. Diese Mail enthält einen Link zur 
@@ -14,4 +14,4 @@ wird dann ein POST-Request durchgeführt, welcher eine Antwort auf eine Nachrich
 # Screenshot
 
 ![User-Interface](user-interface.png)  
-Stand 02.12.2019
+Stand 03.12.2019
