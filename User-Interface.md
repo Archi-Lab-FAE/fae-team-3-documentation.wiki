@@ -14,4 +14,4 @@ wird dann ein POST-Request durchgeführt, welcher eine Antwort auf eine Nachrich
 # Screenshot
 
 ![User-Interface](user-interface.png)  
-Stand 03.12.2019
+Stand 05.12.2019
