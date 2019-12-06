@@ -2,6 +2,7 @@
 2. [Domain Model](Domain-Model)
    * [Domain Model mit Events](Events-im-Datenmodell)
 3. [Event Storming](Event-Storming)
+3. [Kafka Events](Events)
 4. [Meeting minutes](Meeting-minutes)
    * [2019-10-31](Meeting-notes---31.10.2019)
    * [2019-11-29](Meeting-notes---29.11.2019)
