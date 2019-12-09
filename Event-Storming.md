@@ -1,5 +1,3 @@
-# Event Storming
-
 Das Nachrichtensystem bildet das letzte Glied in der zeitlichen Abfolge des gesamten Event Stormings.
 Nachfolgend sind die Ergebnisse des Nachrichtensystems zuerst visuell und anschließend textuell dargestellt.
 
