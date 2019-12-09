@@ -1,6 +1,15 @@
-Im folgenden sind die Ergebnisse unseres Event Stormings noch einmal verschriftlicht.
+# Event Storming
 
-## Events
+Das Nachrichtensystem bildet das letzte Glied in der zeitlichen Abfolge des gesamten Event Stormings.
+Nachfolgend sind die Ergebnisse des Nachrichtensystems zuerst visuell und anschließend textuell dargestellt.
+
+
+## Visuelle Darstellung
+![Event Storming](Event%20Storming.svg)
+
+## Textuelle Darstellung
+
+### Events
 
 |Nr| Beschreibung                                        |
 |--|-----------------------------------------------------|
@@ -29,7 +38,7 @@ Im folgenden sind die Ergebnisse unseres Event Stormings noch einmal verschriftl
 |23| Hilde wurde (vom Heim) abgeholt                     |
 
 
-## Personen
+### Personen
 
 |Nr| Name | Zugehöriges Events|
 |--|------|-------------------|
@@ -38,7 +47,7 @@ Im folgenden sind die Ergebnisse unseres Event Stormings noch einmal verschriftl
 | 3| Maria| Alle| 
 | 4| Personal des Seniorenheims| 22|
 
-## What the F***
+### What the F***
 |Nr| Frage | Zugehöriges Events|
 |--|------|-------------------|
 | 1| Permantes Tracking ab Alarm möglich?| 1|
@@ -52,7 +61,7 @@ Im folgenden sind die Ergebnisse unseres Event Stormings noch einmal verschriftl
 | 9| Nach welcher Zeit wird das Pflegeheim kontaktiert?| 21|
 |10| Was sollen die dann machen?| 22|
 
-## Social Impact
+### Social Impact
 
 |Nr| Auswirkung | Zugehöriges Events|
 |--|------|-------------------|
@@ -63,7 +72,7 @@ Im folgenden sind die Ergebnisse unseres Event Stormings noch einmal verschriftl
 | 5| Maria fühlt sich verloren, wenn die Hilfe lange dauert| 8,9, 15, 16|
 | 6| ggf. mehr Personal nötig, wenn Angehörige nicht erreicht wurden| 22|
 
-## Features
+### Features
 |Nr| Feature | Zugehöriges Events|
 |--|------|-------------------|
 | 1| Angehöriger der am nächsten dran ist oder nach eigenem Bewegungsprofil Zeit hat bekommt Nachricht zuerest| 2|
