@@ -12,5 +12,7 @@ Wir wollen folgende Events konsumieren:
 
 Wir wollen folgende Events emitten:
 
-- Ausnahmesituation erstellt
-- Ausnahmesituation abgeschlossen
+| Kafka Topic                    | Beschreibung  |
+| ------------------------------ |-------------|
+| ausnahmesituationErstellt      | Wird emitted, wenn eine Ausnahmesituation erstellt wird |
+| ausnahmesituationAbgeschlossen | Wird emitted, wenn eine Ausnahmesituation abgeschlossen ist |
