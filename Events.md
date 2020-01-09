@@ -10,9 +10,9 @@ Wir wollen folgende Events konsumieren:
 
 ## To-Emit Events
 
-Wir wollen folgende Events emitten:
+Folgende Events werden versendet:
 
 | Kafka Topic                    | Beschreibung  |
 | ------------------------------ |-------------|
-| ausnahmesituationErstellt      | Wird emitted, wenn eine Ausnahmesituation erstellt wird |
-| ausnahmesituationAbgeschlossen | Wird emitted, wenn eine Ausnahmesituation abgeschlossen ist |
+| ausnahmesituationErstellt      | Wird versendet, wenn eine Ausnahmesituation erstellt wird |
+| ausnahmesituationAbgeschlossen | Wird versendet, wenn eine Ausnahmesituation abgeschlossen ist |
