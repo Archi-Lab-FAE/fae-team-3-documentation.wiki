@@ -7,4 +7,4 @@
    * [2019-10-31](Meeting-notes---31.10.2019)
    * [2019-11-29](Meeting-notes---29.11.2019)
 5. [User-Interface](User-Interface)
-6. [REST API Dokumentation](REST API Dokumentation)
+6. [REST API Dokumentation](https://github.com/Archi-Lab-FAE/fae-team-3-documentation/wiki/REST-API-Dokumentation)
