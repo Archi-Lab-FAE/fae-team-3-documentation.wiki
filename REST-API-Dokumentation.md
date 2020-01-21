@@ -1,7 +1,7 @@
 # Links zur API-Dokumentation
 
 Die REST API Dokumentation ist unter:  
-[SwaggerUI](https://api.fae.archi-lab.io/team-3/swagger-ui.html)
+[SwaggerUI](https://api.fae.archi-lab.io/team-3/swagger-ui/index.html?url=https://api.fae.archi-lab.io/team-3/v3/api-docs)
 
 Und das json dazu unter:  
 [Json](https://api.fae.archi-lab.io/team-3/v3/api-docs)
