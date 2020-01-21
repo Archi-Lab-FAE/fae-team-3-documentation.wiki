@@ -153,7 +153,7 @@ System.out.println(response.toString());
   "text": "string",
   "ausnahmesituation": {
     "aunamesituationId": "string",
-    "trackerId": "string",
+    "positionssenderId": "string",
     "text": "string",
     "nachrichten": [
       null
@@ -183,7 +183,7 @@ System.out.println(response.toString());
   "text": "string",
   "ausnahmesituation": {
     "aunamesituationId": "string",
-    "trackerId": "string",
+    "positionssenderId": "string",
     "text": "string",
     "nachrichten": [
       null
@@ -281,7 +281,7 @@ System.out.println(response.toString());
 ```json
 {
   "aunamesituationId": "string",
-  "trackerId": "string",
+  "positionssenderId": "string",
   "text": "string",
   "nachrichten": [
     {
@@ -310,7 +310,7 @@ System.out.println(response.toString());
 ```json
 {
   "aunamesituationId": "string",
-  "trackerId": "string",
+  "positionssenderId": "string",
   "text": "string",
   "nachrichten": [
     {
@@ -490,7 +490,7 @@ This operation does not require authentication
 ```json
 {
   "aunamesituationId": "string",
-  "trackerId": "string",
+  "positionssenderId": "string",
   "text": "string",
   "nachrichten": [
     {
@@ -512,7 +512,7 @@ This operation does not require authentication
 |Name|Type|Required|Restrictions|Description|
 |---|---|---|---|---|
 |aunamesituationId|string|false|none|none|
-|trackerId|string|false|none|none|
+|positionssenderId|string|false|none|none|
 |text|string|false|none|none|
 |nachrichten|[[Nachricht](#schemanachricht)]|false|none|none|
 
@@ -529,7 +529,7 @@ This operation does not require authentication
   "text": "string",
   "ausnahmesituation": {
     "aunamesituationId": "string",
-    "trackerId": "string",
+    "positionssenderId": "string",
     "text": "string",
     "nachrichten": [
       null
@@ -572,16 +572,16 @@ This operation does not require authentication
 |---|---|---|---|---|
 |text|string|false|none|none|
 
-<h2 id="tocS_Tracker">Tracker</h2>
+<h2 id="tocS_Positionssender">Positionssender</h2>
 <!-- backwards compatibility -->
-<a id="schematracker"></a>
-<a id="schema_Tracker"></a>
-<a id="tocStracker"></a>
-<a id="tocstracker"></a>
+<a id="schemapositionssender"></a>
+<a id="schema_Positionssender"></a>
+<a id="tocSpositionssender"></a>
+<a id="tocspositionssender"></a>
 
 ```json
 {
-  "trackerId": "string"
+  "positionssenderId": "string"
 }
 
 ```
@@ -590,5 +590,5 @@ This operation does not require authentication
 
 |Name|Type|Required|Restrictions|Description|
 |---|---|---|---|---|
-|trackerId|string|true|none|none|
+|positionssenderId|string|true|none|none|
 
