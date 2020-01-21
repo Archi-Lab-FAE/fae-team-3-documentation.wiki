@@ -211,7 +211,7 @@ Dies ist die Event-Dokumenation für das Nachrichtensystem. Weitere Erläuterung
 ```json
 {
   "ausnahmesituationId": "f33c6cd8-1697-11ea-8d71-362b9e155667",
-  "trackerId": "f33c6cd8-1697-11ea-8d71-362b9e155667",
+  "positionssenderId": "f33c6cd8-1697-11ea-8d71-362b9e155667",
   "text": "Alarmknopf Herbert wurde gedrückt."
 }
 ```
