@@ -1,8 +1,10 @@
-# Zonenalarmsystem - Eventing 0.0.1 documentation
+# Zonenalarmsystem - Eventing / ASyncApi documentation
 
 
 
-Dies ist die Event-Dokumenation für das Zonenalarmsystem. Weitere Erläuterungen zum Projekt können dem [Domain Vision Statement](https://github.com/Archi-Lab-FAE/fae-team-2-documentation). Beachte dazu auch: [Event Structure](https://fae.archi-lab.io/global/2020/01/10/team-3-Event-Structure.html).
+Dies ist die Event-Dokumenation für das Zonenalarmsystem. Die Events sind nach der in der  Global Decision [Event Structure](https://fae.archi-lab.io/global/2020/01/10/team-3-Event-Structure.html) festgelegten Struktur aufgebaut.
+
+Weitere Erläuterungen zum Projekt können dem [Domain Vision Statement](https://github.com/Archi-Lab-FAE/fae-team-2-documentation). Beachte dazu auch: .
 
 
 ## Table of Contents
@@ -222,6 +224,51 @@ Dies ist die Event-Dokumenation für das Zonenalarmsystem. Weitere Erläuterunge
     
       
 <tr>
+  <td>position </td>
+  <td>object</td>
+  <td></td>
+  <td><em>Any</em></td>
+</tr>
+
+
+
+
+
+<tr>
+  <td>position.laengengrad </td>
+  <td>number</td>
+  <td></td>
+  <td><em>Any</em></td>
+</tr>
+
+
+
+
+
+
+
+
+
+<tr>
+  <td>position.breitengrad </td>
+  <td>number</td>
+  <td></td>
+  <td><em>Any</em></td>
+</tr>
+
+
+
+
+
+
+
+
+
+
+
+    
+      
+<tr>
   <td>nachrichten </td>
   <td>array(object)</td>
   <td></td>
@@ -399,6 +446,10 @@ Dies ist die Event-Dokumenation für das Zonenalarmsystem. Weitere Erläuterunge
   "ausnahmesituationId": "f33c6cd8-1697-11ea-8d71-362b9e155667",
   "positionssenderId": "f33c6cd8-1697-11ea-8d71-362b9e155667",
   "text": "Alarmknopf Herbert wurde gedrückt.",
+  "position": {
+    "laengengrad": 51.02363,
+    "breitengrad": 7.563658
+  },
   "nachrichten": [
     {
       "nachrichtenId": "f33c6cd8-1697-11ea-8d71-362b9e155667",
