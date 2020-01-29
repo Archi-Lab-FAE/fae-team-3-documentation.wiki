@@ -8,3 +8,4 @@
 5. [User-Interface](User-Interface)
 6. [REST API Dokumentation](https://github.com/Archi-Lab-FAE/fae-team-3-documentation/wiki/REST-API-Dokumentation)
 7. [AsyncAPI Dokumentation](https://github.com/Archi-Lab-FAE/fae-team-3-documentation/wiki/AsyncAPI-Dokumentation)
+7. [ELSI Assessment](ELSI-Assessment)
