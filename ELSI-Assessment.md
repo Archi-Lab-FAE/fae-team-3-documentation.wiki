@@ -1,5 +1,3 @@
-# ELSI Assessment
-
 Während des Assessments haben wir uns zunächst mit den bereits in der Excel Datei vorhandenen Zielen, Risiken und Anforderungen auseinandergesetzt. Aufgrund von Diskussionen zu den unterschiedlichen Zielen und Risiken haben wir es zeitlich leider nicht geschafft Epics zu erstellen. 
 
 Folgende Anforderungen haben wir für eine demenziell erkrankte Person ergänzt:
