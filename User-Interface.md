@@ -1,6 +1,6 @@
 # User Interface
 
-In der Vorlesung wurde gewünscht, dass wir die bisherige Implementierung durch ein User-Interface in Node-Red ersetzen. Die Informationen zur alten Implementierung sind weiter unten zu finden.
+In der Vorlesung wurde gewünscht, dass wir die bisherige Implementierung durch ein User-Interface in Node-Red ersetzen. Die Informationen zur alten, unserer Meinung nach realitätsnäheren, Implementierung sind weiter unten zu finden.
 
 Das aktuelle User-Interface in Node-Red ist nicht für eine produktive Verwendung geeignet. Das liegt hauptsächlich daran, dass es notwendig ist die ID der Nachricht, auf die geantwortet werden soll, in einem Feld einzutragen. Normalerweise sollte der Benutzer mit dieser nicht in Kontakt kommen. Auch der untere Bereich "Gesendete Antwort" dient nur dem Zweck ein kurzes Feedback zu geben. In einem produktiven Interface sollte der Benutzer über das erfolgreiche Versenden der Nachricht anders informiert werden. Beispielsweise über ein Popup, eine weitere Seite oder etwas anderes vergleichbares.
 
