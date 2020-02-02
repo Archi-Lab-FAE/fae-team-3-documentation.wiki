@@ -1,10 +1,9 @@
-# Zonenalarmsystem - Eventing / ASyncApi documentation
+# Nachrichtensystem - Eventing / ASyncApi documentation
 
 
+Dies ist die Event-Dokumenation für das Nachrichtensystem. Die Events sind nach der in der  Global Decision [Event Structure](https://fae.archi-lab.io/global/2020/01/10/team-3-Event-Structure.html) festgelegten Struktur aufgebaut.
 
-Dies ist die Event-Dokumenation für das Zonenalarmsystem. Die Events sind nach der in der  Global Decision [Event Structure](https://fae.archi-lab.io/global/2020/01/10/team-3-Event-Structure.html) festgelegten Struktur aufgebaut.
-
-Weitere Erläuterungen zum Projekt können dem [Domain Vision Statement](https://github.com/Archi-Lab-FAE/fae-team-2-documentation). Beachte dazu auch: .
+Weitere Erläuterungen zum Projekt können dem [Wiki](https://github.com/Archi-Lab-FAE/fae-team-3-documentation/wiki) des Nachrichtensystems entnommen werden.
 
 
 ## Table of Contents
