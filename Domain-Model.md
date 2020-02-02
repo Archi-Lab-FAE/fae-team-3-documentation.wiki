@@ -6,9 +6,9 @@
 > Links zu den jeweiligen Glossarbegriffen:  
 > * [Ausnahmesituation](https://fae.archi-lab.io/glossary/2019/11/04/Glossary-Ausnahmesituation.html)
 > * [Positionssender](https://fae.archi-lab.io/glossary/2019/11/15/Glossary-Positionssender.html)
-> * [Dementiell Erkrankter](https://fae.archi-lab.io/glossary/2019/11/15/Glossary-Dementiell-Erkrankter.html)
+> * [Dementiell Erkrankter](https://fae.archi-lab.io/glossary/2019/11/15/Glossary-dementiell-Erkrankter.html)
 > * [Kontaktperson](https://fae.archi-lab.io/glossary/2019/11/06/Glossary-Kontaktperson.html)
-> * [Nachricht](https://fae.archi-lab.io/glossary/2019/11/06/Glossary-Kontaktperson.html)
+> * [Nachricht](https://fae.archi-lab.io/glossary/2019/11/04/Glossary-Nachricht.html)
 > * [Antwort](https://fae.archi-lab.io/glossary/2019/11/04/Glossary-Antwort.html)
 
 ## Erläuterungen
