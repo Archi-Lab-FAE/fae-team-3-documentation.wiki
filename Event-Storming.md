@@ -19,7 +19,7 @@ Nachfolgend sind die Ergebnisse des Nachrichtensystems zuerst visuell und anschl
 | 6| Maria ist nicht rangegangen                         |
 | 7| Maria ist rangegangen                               |
 | 8| Fritz hat Maria nicht abgeholt                      |
-| 9| Fritz hat Maria zurück gelotzt der abgeholt         |
+| 9| Fritz hat Maria zurück gelotzt oder abgeholt         |
 |10| Hilde + Fritz gehen hin (+ärgern sich dann)         |
 |11| Fritz sagt ab                                       |
 |12| Fritz wird von den Benachrichtigungen ausgeschlossen|
