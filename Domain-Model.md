@@ -13,7 +13,7 @@
 
 ## Erläuterungen
 
-Die Ausnahmesituation ist das Element, die am Ende von Außen über Post-Requests angesteuert werden sollen. Diese enthält 
+Die Ausnahmesituation ist das Element, das von Außen über Post-Requests angesteuert werden soll. Diese enthält 
 eine Relation zu einem Positionssender, über den der demenziell Erkrankte und seine Kontaktpersonen identifiziert werden können und eine optionale Position mit Längen- und Breitengrad.
 Die Entitäten der Registrierung konsumieren wir mit Hilfe von Events.
 Die restlichen Entitäten verwalten wir selber. 
