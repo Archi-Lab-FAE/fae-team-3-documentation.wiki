@@ -1,5 +1,5 @@
 * Wir erhalten nicht mehr die betroffene Person sondern
-  * Die TrackierID des betroffenen
+  * Die TrackerID des betroffenen
   * Die eigentliche Nachricht
 * So halten wir uns für spätere neue Komponenten, welche eine Ausnahmesituation erzeugen könnten offen.
 * Wir versuche den eigentlichen Nachrichtenversand in einer einfachen Form zu implementieren. Erste Idee dafür:
